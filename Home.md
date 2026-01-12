@@ -12,17 +12,13 @@ Welcome to the Nubicustos documentation wiki. This wiki provides comprehensive d
 ### Core Features
 - [[Scan Orchestration|Scan-Orchestration]] - How the scan system works
 - [[Security Tools Reference|Security-Tools-Reference]] - All supported scanning tools
-- [[Scan Profiles|Scan-Profiles]] - Quick, Comprehensive, and Compliance profiles
 
 ### API Reference
 - [[REST API Overview|API]] - Complete API documentation
-- [[Scans API|API-Scans-Endpoint]] - Detailed scans endpoint reference
-- [[Findings API|API-Findings-Endpoint]] - Query and filter findings
 
 ### Architecture
 - [[System Architecture|ARCHITECTURE]] - Technical architecture overview
-- [[Data Flow|Data-Flow]] - How data moves through the system
-- [[Database Schema|Database-Schema]] - PostgreSQL and Neo4j schemas
+- [[Code Structure|STRUCTURE]] - Repository organization
 
 ### Security
 - [[Security Analysis|Security-Analysis]] - Security considerations and best practices
@@ -30,7 +26,6 @@ Welcome to the Nubicustos documentation wiki. This wiki provides comprehensive d
 
 ### Development
 - [[Contributing|CONTRIBUTING]] - How to contribute to the project
-- [[Code Structure|STRUCTURE]] - Repository organization
 
 ---
 
